@@ -20,7 +20,7 @@ Output
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T05:56:59.724Z  
+**Submitted:** 2026-12-31T05:59:33.989Z  
 
 ```cpp
 #include <iostream>
@@ -29,6 +29,9 @@ using namespace std;
 int main() {
   int a = 4 + 8;
   cout << a;
+  
+  
+  
 
   return 0;
 }
