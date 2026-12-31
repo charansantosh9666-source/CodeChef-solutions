@@ -9,23 +9,20 @@ Rectify the errors to make the program compile successfully.
 ### Sample 1:
 Input
 Output
-
 ```
-
 ```
-
 ```
 12
 ```
 
 ## Solution
 
-**Language:** c_cpp  
-**Runtime:** N/A  
+**Language:** C++  
+**Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-08-27T16:25:49.290Z  
+**Submitted:** 2026-12-31T05:56:59.724Z  
 
-```c_cpp
+```cpp
 #include <iostream>
 using namespace std;
 
