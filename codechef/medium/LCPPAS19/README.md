@@ -28,7 +28,7 @@ CodeChef
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T05:31:17.318Z  
+**Submitted:** 2026-12-31T06:19:25.861Z  
 
 ```cpp
 #include <iostream>
@@ -37,6 +37,7 @@ using namespace std;
 int main() {
     // Your code here
     cout<<"I"<<endl<<"love"<<endl<<"CodeChef";
+    
     return 0;
 }
 ```
